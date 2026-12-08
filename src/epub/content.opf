@@ -32,18 +32,18 @@
 		<dc:title id="title">The Narrative of Arthur Gordon Pym of Nantucket</dc:title>
 		<meta property="file-as" refines="#title">Narrative of Arthur Gordon Pym of Nantucket, The</meta>
 		<dc:subject id="subject-1">Whaling ships--Fiction</dc:subject>
-		<dc:subject id="subject-2">Young men--Fiction</dc:subject>
-		<dc:subject id="subject-3">Stowaways--Fiction</dc:subject>
-		<dc:subject id="subject-4">Mutiny--Fiction</dc:subject>
-		<dc:subject id="subject-5">Nantucket Island (Mass.)--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh2008113462</meta>
+		<dc:subject id="subject-2">Young men--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh2008114024</meta>
+		<dc:subject id="subject-3">Stowaways--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">sh2010114797</meta>
+		<dc:subject id="subject-4">Mutiny--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-4">LCSH</meta>
 		<meta property="term" refines="#subject-4">sh2008108079</meta>
+		<dc:subject id="subject-5">Nantucket Island (Mass.)--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-5">LCSH</meta>
 		<meta property="term" refines="#subject-5">sh2008116249</meta>
 		<meta property="schema:genre">Adventure</meta>
